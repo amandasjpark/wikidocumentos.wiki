@@ -20,16 +20,16 @@
 > Revisar a documentação criada.
 
 * 4 - Comente quais são os tipos de documentação que podem ser adotados e cite algum exemplo (modelo, site ou software).
-GDD - Game Design Document
-Site do gitbook
-Alguns modelo que encontrei na pesquisa:
-SQL: arquivo específico para administração e dados;
-TXT e WORD: arquivos de texto;
-EXE: arquivo de execução;
-ZIP e RAR: arquivos compactados;
-PSD: gerado pelo Photoshop;
-CDR: gerado pelo Corel Draw;
-XML: arquivo gerado para documentos usados na internet;
+> GDD - Game Design Document
+> Site do gitbook
+> Alguns modelo que encontrei na pesquisa:
+> SQL: arquivo específico para administração e dados;
+> TXT e WORD: arquivos de texto;
+> EXE: arquivo de execução;
+> ZIP e RAR: arquivos compactados;
+> PSD: gerado pelo Photoshop;
+> CDR: gerado pelo Corel Draw;
+> XML: arquivo gerado para documentos usados na internet;
 
 * 5 - Como escrever documentação de software?
-Para começar a escrever uma documentação de software,
+> Para começar a escrever uma documentação de software, é recomendável escolher um template de documentos para organizar melhor no desenvolvimento. Na escrita do documento precisamos estar sempre atentos com a linguagem que está sendo utilizada, sendo uma linguagem culta das normas do padrão brasileiro, e durante o processo da escrita precisamos evitar palavras redundantes e ambíguas. 
